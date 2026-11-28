@@ -1,0 +1,1 @@
+DROP TRIGGER IF EXISTS on_auth_user_active_update ON public.service_users;
