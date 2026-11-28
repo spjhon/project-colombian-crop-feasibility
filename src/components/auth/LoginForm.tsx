@@ -107,7 +107,7 @@ export const LoginForm = ({
         }
         setIsLoading(false);
       } finally {
-        
+        setIsLoading(false);
       }
     }
 
@@ -146,7 +146,7 @@ export const LoginForm = ({
         setError(message)
         setIsLoading(false);
       }finally{
-        
+        setIsLoading(false);
       }
       
       
